@@ -1,0 +1,27 @@
+{
+  "name": "ejemplo_clase_devops_26",
+  "version": "1.0.0",
+  "description": "Practica de clase Misia 26/27",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MARIO-MISIA26-27/Ejemplo_clase_devops_26.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/MARIO-MISIA26-27/Ejemplo_clase_devops_26/issues"
+  },
+  "homepage": "https://github.com/MARIO-MISIA26-27/Ejemplo_clase_devops_26#readme",
+  "devDependencies": {
+    "jest": "^30.5.2"
+  }
+}
