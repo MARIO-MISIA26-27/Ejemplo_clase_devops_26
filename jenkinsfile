@@ -68,8 +68,9 @@ options {
     }
     success {
       echo "Correcto: ${IMAGEN}:${VERSION}"
-   }
-  failure {
-    echo 'Revisar la etapa en rojo'
+    }
+    failure {
+      echo 'Revisar la etapa en rojo'
+    }
   }
 }
